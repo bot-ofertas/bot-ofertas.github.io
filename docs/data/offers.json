@@ -1,6 +1,51 @@
 {
   "products": [
     {
+      "titulo": "Vinho Tinto Monte Velho 750ml",
+      "preco": 59.9,
+      "preco_original": 92.9,
+      "desconto_pct": 35.5,
+      "foto": "https://m.media-amazon.com/images/I/61uTJ8g-jCL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "cupons",
+      "score": 66,
+      "enviado_em": "2026-12-18T11:06:49.528102",
+      "link": "https://www.amazon.com.br/dp/B003SNTSNG?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "boa",
+      "menor_preco_30d": 59.9,
+      "menor_periodo": false,
+      "verificada": true
+    },
+    {
+      "titulo": "Vinho Pé Branco Esporão - 750ml",
+      "preco": 34.9,
+      "preco_original": 39.9,
+      "desconto_pct": 12.5,
+      "foto": "https://m.media-amazon.com/images/I/61KMR+L0vKL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "cupons",
+      "score": 41,
+      "enviado_em": "2026-12-18T11:06:40.806192",
+      "link": "https://www.amazon.com.br/dp/B00DTRY0K2?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "ruim",
+      "menor_preco_30d": 34.9,
+      "menor_periodo": true,
+      "verificada": true
+    },
+    {
+      "titulo": "Bicicleta Elétrica Urbana para Adultos, Bike Elétrica para Cidade, 60V 20Ah, Autonomia 50km, 350W, Freios a Tambor e Suspensão Dupla – Ideal para Compras e Trabalho",
+      "preco": 3999.99,
+      "preco_original": 4799.99,
+      "desconto_pct": 16.7,
+      "foto": "https://m.media-amazon.com/images/I/71TzKX8jWmL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "cupons",
+      "score": 66,
+      "enviado_em": "2026-12-18T11:06:32.102888",
+      "link": "https://www.amazon.com.br/dp/B0HF7XV4MN?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "boa",
+      "menor_preco_30d": 3999.99,
+      "menor_periodo": false,
+      "verificada": true
+    },
+    {
       "titulo": "Cooler Termico Mochila Térmica com Isolamento de 16h, Impermeável (23, Litros)",
       "preco": 78.99,
       "preco_original": 99.99,
@@ -12,7 +57,7 @@
       "link": "https://www.amazon.com.br/dp/B0GTVGVNLX?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
       "classe": "media",
       "menor_preco_30d": 78.99,
-      "menor_periodo": false,
+      "menor_periodo": true,
       "verificada": true
     },
     {
@@ -42,7 +87,7 @@
       "link": "https://www.amazon.com.br/dp/B0FHHLZZVD?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
       "classe": "boa",
       "menor_preco_30d": 199.0,
-      "menor_periodo": false,
+      "menor_periodo": true,
       "verificada": true
     }
   ],
@@ -58,17 +103,17 @@
     "link": "https://www.amazon.com.br/dp/B0FHHLZZVD?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
     "classe": "boa",
     "menor_preco_30d": 199.0,
-    "menor_periodo": false,
+    "menor_periodo": true,
     "verificada": true
   },
   "stats": {
     "cupons": {
-      "total": 3,
-      "score_medio": 60,
-      "desconto_medio": 25,
-      "maior_desconto": 33
+      "total": 6,
+      "score_medio": 59,
+      "desconto_medio": 23,
+      "maior_desconto": 35
     }
   },
-  "updated_at": "2026-12-17T11:38:11.799022",
-  "total": 3
+  "updated_at": "2026-12-18T11:07:00.634522",
+  "total": 6
 }
