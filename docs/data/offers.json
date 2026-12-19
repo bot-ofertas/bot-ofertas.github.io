@@ -1,6 +1,51 @@
 {
   "products": [
     {
+      "titulo": "Apple iPhone 16e de 128 GB — Branco",
+      "preco": 3299.0,
+      "preco_original": 5799.0,
+      "desconto_pct": 43.1,
+      "foto": "https://m.media-amazon.com/images/I/41Zguc9CziL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "ofertas_dia",
+      "score": 90,
+      "enviado_em": "2026-12-19T10:38:22.911566",
+      "link": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "excelente",
+      "menor_preco_30d": 3299.0,
+      "menor_periodo": false,
+      "verificada": true
+    },
+    {
+      "titulo": "MBOX Árvore de Natal 2,1m com 1100 Galhos Volumosos, Base Metálica Reforçada e Montagem Rápida – Pinheiro Luxuoso para Decoração Natalina de Destaque",
+      "preco": 139.99,
+      "preco_original": 189.99,
+      "desconto_pct": 26.3,
+      "foto": "https://m.media-amazon.com/images/I/81ACCznOd7L._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "cupons",
+      "score": 63,
+      "enviado_em": "2026-12-19T10:38:14.418495",
+      "link": "https://www.amazon.com.br/dp/B0HHN452NK?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "media",
+      "menor_preco_30d": 139.99,
+      "menor_periodo": false,
+      "verificada": true
+    },
+    {
+      "titulo": "Azeite Andorinha Extra Virgem 750ml",
+      "preco": 40.9,
+      "preco_original": 47.0,
+      "desconto_pct": 13.0,
+      "foto": "https://m.media-amazon.com/images/I/71Eoq4BOEAL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "cupons",
+      "score": 41,
+      "enviado_em": "2026-12-19T10:38:05.897050",
+      "link": "https://www.amazon.com.br/dp/B07Y5PMSXM?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "ruim",
+      "menor_preco_30d": 40.9,
+      "menor_periodo": true,
+      "verificada": true
+    },
+    {
       "titulo": "Vinho Tinto Monte Velho 750ml",
       "preco": 59.9,
       "preco_original": 92.9,
@@ -12,7 +57,7 @@
       "link": "https://www.amazon.com.br/dp/B003SNTSNG?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
       "classe": "boa",
       "menor_preco_30d": 59.9,
-      "menor_periodo": false,
+      "menor_periodo": true,
       "verificada": true
     },
     {
@@ -72,7 +117,7 @@
       "link": "https://www.amazon.com.br/dp/B07YNQHGWP?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
       "classe": "media",
       "menor_preco_30d": 57.9,
-      "menor_periodo": false,
+      "menor_periodo": true,
       "verificada": true
     },
     {
@@ -92,28 +137,34 @@
     }
   ],
   "produto_do_dia": {
-    "titulo": "Basike Carregador Portátil, Power Bank 20000mAh com Cabos Integrados(Cinza) | Carregamento Rápido 22.5W(MAX), Compacto, Led Indicador de Bateria para iPhone/Samsung/Huawei/Xiaomi",
-    "preco": 199.0,
-    "preco_original": 299.0,
-    "desconto_pct": 33.4,
-    "foto": "https://m.media-amazon.com/images/I/71CaEL1eQoL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-    "categoria": "cupons",
-    "score": 72,
-    "enviado_em": "2026-12-17T11:37:43.957988",
-    "link": "https://www.amazon.com.br/dp/B0FHHLZZVD?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
-    "classe": "boa",
-    "menor_preco_30d": 199.0,
-    "menor_periodo": true,
+    "titulo": "Apple iPhone 16e de 128 GB — Branco",
+    "preco": 3299.0,
+    "preco_original": 5799.0,
+    "desconto_pct": 43.1,
+    "foto": "https://m.media-amazon.com/images/I/41Zguc9CziL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "categoria": "ofertas_dia",
+    "score": 90,
+    "enviado_em": "2026-12-19T10:38:22.911566",
+    "link": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+    "classe": "excelente",
+    "menor_preco_30d": 3299.0,
+    "menor_periodo": false,
     "verificada": true
   },
   "stats": {
     "cupons": {
-      "total": 6,
-      "score_medio": 59,
+      "total": 8,
+      "score_medio": 57,
       "desconto_medio": 23,
       "maior_desconto": 35
+    },
+    "ofertas_dia": {
+      "total": 1,
+      "score_medio": 90,
+      "desconto_medio": 43,
+      "maior_desconto": 43
     }
   },
-  "updated_at": "2026-12-18T11:07:00.634522",
-  "total": 6
+  "updated_at": "2026-12-19T10:38:33.192654",
+  "total": 9
 }
