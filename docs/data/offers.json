@@ -1,6 +1,51 @@
 {
   "products": [
     {
+      "titulo": "Apple iPhone 17 de 256 GB — Lavanda",
+      "preco": 6221.0,
+      "preco_original": 7999.0,
+      "desconto_pct": 22.2,
+      "foto": "https://m.media-amazon.com/images/I/41OcUUYkgbL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "ofertas_dia",
+      "score": 72,
+      "enviado_em": "2026-12-20T10:46:20.565634",
+      "link": "https://www.amazon.com.br/dp/B0GQWVYKZV?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "boa",
+      "menor_preco_30d": 6221.0,
+      "menor_periodo": false,
+      "verificada": true
+    },
+    {
+      "titulo": "Apple iPhone 15 (128 GB) — Azul",
+      "preco": 3799.0,
+      "preco_original": 5999.0,
+      "desconto_pct": 36.7,
+      "foto": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "ofertas_dia",
+      "score": 86,
+      "enviado_em": "2026-12-20T10:46:11.824772",
+      "link": "https://www.amazon.com.br/dp/B0CP6CR795?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "excelente",
+      "menor_preco_30d": 3799.0,
+      "menor_periodo": false,
+      "verificada": true
+    },
+    {
+      "titulo": "Celular Galaxy A27 5G 256GB, câmera tripla de 50MP - Rosa",
+      "preco": 2110.0,
+      "preco_original": 2799.0,
+      "desconto_pct": 24.6,
+      "foto": "https://m.media-amazon.com/images/I/51MqRwJSxrL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+      "categoria": "cupons",
+      "score": 79,
+      "enviado_em": "2026-12-20T10:46:02.983359",
+      "link": "https://www.amazon.com.br/dp/B0H856WX6M?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+      "classe": "boa",
+      "menor_preco_30d": 2110.0,
+      "menor_periodo": false,
+      "verificada": true
+    },
+    {
       "titulo": "Apple iPhone 16e de 128 GB — Branco",
       "preco": 3299.0,
       "preco_original": 5799.0,
@@ -12,7 +57,7 @@
       "link": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
       "classe": "excelente",
       "menor_preco_30d": 3299.0,
-      "menor_periodo": false,
+      "menor_periodo": true,
       "verificada": true
     },
     {
@@ -27,7 +72,7 @@
       "link": "https://www.amazon.com.br/dp/B0HHN452NK?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
       "classe": "media",
       "menor_preco_30d": 139.99,
-      "menor_periodo": false,
+      "menor_periodo": true,
       "verificada": true
     },
     {
@@ -87,84 +132,39 @@
       "link": "https://www.amazon.com.br/dp/B0HF7XV4MN?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
       "classe": "boa",
       "menor_preco_30d": 3999.99,
-      "menor_periodo": false,
-      "verificada": true
-    },
-    {
-      "titulo": "Cooler Termico Mochila Térmica com Isolamento de 16h, Impermeável (23, Litros)",
-      "preco": 78.99,
-      "preco_original": 99.99,
-      "desconto_pct": 21.0,
-      "foto": "https://m.media-amazon.com/images/I/71t1OQfZKhL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-      "categoria": "cupons",
-      "score": 56,
-      "enviado_em": "2026-12-17T11:38:01.088114",
-      "link": "https://www.amazon.com.br/dp/B0GTVGVNLX?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
-      "classe": "media",
-      "menor_preco_30d": 78.99,
-      "menor_periodo": true,
-      "verificada": true
-    },
-    {
-      "titulo": "Vinho Verde Bico Amarelo Esporão 750ml",
-      "preco": 57.9,
-      "preco_original": 74.0,
-      "desconto_pct": 21.8,
-      "foto": "https://m.media-amazon.com/images/I/51jlBOHKuPL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-      "categoria": "cupons",
-      "score": 51,
-      "enviado_em": "2026-12-17T11:37:52.506452",
-      "link": "https://www.amazon.com.br/dp/B07YNQHGWP?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
-      "classe": "media",
-      "menor_preco_30d": 57.9,
-      "menor_periodo": true,
-      "verificada": true
-    },
-    {
-      "titulo": "Basike Carregador Portátil, Power Bank 20000mAh com Cabos Integrados(Cinza) | Carregamento Rápido 22.5W(MAX), Compacto, Led Indicador de Bateria para iPhone/Samsung/Huawei/Xiaomi",
-      "preco": 199.0,
-      "preco_original": 299.0,
-      "desconto_pct": 33.4,
-      "foto": "https://m.media-amazon.com/images/I/71CaEL1eQoL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
-      "categoria": "cupons",
-      "score": 72,
-      "enviado_em": "2026-12-17T11:37:43.957988",
-      "link": "https://www.amazon.com.br/dp/B0FHHLZZVD?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
-      "classe": "boa",
-      "menor_preco_30d": 199.0,
       "menor_periodo": true,
       "verificada": true
     }
   ],
   "produto_do_dia": {
-    "titulo": "Apple iPhone 16e de 128 GB — Branco",
-    "preco": 3299.0,
-    "preco_original": 5799.0,
-    "desconto_pct": 43.1,
-    "foto": "https://m.media-amazon.com/images/I/41Zguc9CziL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
+    "titulo": "Apple iPhone 15 (128 GB) — Azul",
+    "preco": 3799.0,
+    "preco_original": 5999.0,
+    "desconto_pct": 36.7,
+    "foto": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SF226,226_QL85_.jpg?aicid=discounts-widgets-horizonte",
     "categoria": "ofertas_dia",
-    "score": 90,
-    "enviado_em": "2026-12-19T10:38:22.911566",
-    "link": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
+    "score": 86,
+    "enviado_em": "2026-12-20T10:46:11.824772",
+    "link": "https://www.amazon.com.br/dp/B0CP6CR795?tag=silver1230c-20&linkCode=as2&ascsubtag=bot_telegram",
     "classe": "excelente",
-    "menor_preco_30d": 3299.0,
+    "menor_preco_30d": 3799.0,
     "menor_periodo": false,
     "verificada": true
   },
   "stats": {
     "cupons": {
-      "total": 8,
-      "score_medio": 57,
-      "desconto_medio": 23,
+      "total": 6,
+      "score_medio": 59,
+      "desconto_medio": 21,
       "maior_desconto": 35
     },
     "ofertas_dia": {
-      "total": 1,
-      "score_medio": 90,
-      "desconto_medio": 43,
+      "total": 3,
+      "score_medio": 83,
+      "desconto_medio": 34,
       "maior_desconto": 43
     }
   },
-  "updated_at": "2026-12-19T10:38:33.192654",
+  "updated_at": "2026-12-20T10:46:31.543533",
   "total": 9
 }
